@@ -1,0 +1,2 @@
+[2026-12-02 07:21:44] total=271 dead=1 replaced=0 quarantined=1
+  QUARANTINED [Cartoons & Kids] Disney XD  http://89.187.179.148:826/1368/gXwiagaXda/1672
