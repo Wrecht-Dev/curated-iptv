@@ -1,0 +1,4 @@
+[2026-12-04 18:30:34] total=269 dead=1 replaced=1 quarantined=0
+  REPLACED Cold Case Files
+    old: https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8
+    new: https://jmp2.uk/stvp-USBC390002256 (match 100%)
