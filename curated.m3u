@@ -361,7 +361,7 @@ https://jmp2.uk/stvp-USAK3508706A
 https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5ef4e1b40d9ad000423c4427" tvg-name="Midnight Pulp" tvg-logo="https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png" group-title="Sci-Fi & Fantasy",Midnight Pulp
 https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="545943f1c9f133a519bbac92" tvg-name="MST3K" tvg-logo="https://i.imgur.com/2LSdcga.png" group-title="Sci-Fi & Fantasy",MST3K
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-60d4eddbb2fdec002c141133" tvg-name="MST3K" tvg-logo="https://i.imgur.com/2LSdcga.png" group-title="Sci-Fi & Fantasy",MST3K
 https://mst3k-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="US4500004SQ" tvg-name="Mystery Science Theater 3000" tvg-logo="https://i.imgur.com/8KWjY4o.png" group-title="Sci-Fi & Fantasy",Mystery Science Theater 3000
 https://d1c73nj8qxp55a.cloudfront.net/Mystery_Science_Theater_3000.m3u8
@@ -523,7 +523,7 @@ https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8
 https://jmp2.uk/stvp-US3300011V9
 #EXTINF:-1 tvg-id="6887aaade3703b7d42b64be8" tvg-name="The First 48 by A&E" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7b3bba03-eced-4e52-8627-407fb0406e0d/The_First_48_by_AE_channel_logo_white_RDX.png" group-title="Classic Cable & Sitcoms",The First 48 by A&E
 https://jmp2.uk/plu-6887aaade3703b7d42b64be8.m3u8
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63e2ca44203bafbef831a152" tvg-name="TMZ" tvg-logo="https://i.imgur.com/eLIe7Va.png" group-title="Classic Cable & Sitcoms",TMZ
+#EXTINF:-1 tvg-id="USBD70000213" tvg-name="TMZ" tvg-logo="https://i.imgur.com/eLIe7Va.png" group-title="Classic Cable & Sitcoms",TMZ
 https://jmp2.uk/stvp-USBD70000213
 #EXTINF:-1 tvg-id="" tvg-name="TNT West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Classic Cable & Sitcoms",TNT West
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
