@@ -1,0 +1,48 @@
+[2026-12-07 23:26:48] total=269 dead=43 replaced=2 quarantined=41
+  REPLACED Teletubbies
+    old: https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6615522e50e81fa51eb0df61/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+    new: https://jmp2.uk/stvp-USBD3500015R5 (match 100%)
+  REPLACED TV One Crime and Justice
+    old: https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65282a6091e77473f1a44ff2/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+    new: https://jmp2.uk/stvp-US46000120T (match 100%)
+  QUARANTINED [Cartoons & Kids] Anime 24/7  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-686452b8fbd6d9b449de2be3/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [Cartoons & Kids] FilmRise Anime  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae5819/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [Cartoons & Kids] FilmRise Kids  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae57ff/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [Cartoons & Kids] My Little Pony  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67182cd9d321899c5dc8a00c/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [Cartoons & Kids] Strawberry Shortcake  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6615522e50e81fa51eb0df62/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [Cartoons & Kids] The Kids in the Hall  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-670858335b42d01c9391e325/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] A&E Crime 360  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f74cf7effbe690040689f41/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] American Crimes  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6467891c73e5e029428f0e16/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Bloodline Detectives Hosted by Nancy Grace  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67cbd119cc5136329877e096/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Cold Case Files by A&E  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63f693a3fff2b53dc9ddc8f4/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Court TV Legendary Trials  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-648095ad190e97d15c3470e9/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Crime and Justice  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64224b7a7e28069f56b5d894/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Crime Scene TV  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6615360a8423b8d7e61a099c/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Crime Scenes  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66a2bfe594b6a49cb5054d75/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Crime ThrillHer  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97b45187b3c9f3581fdfb/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Crimes Cults Killers  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97410187b3c9f3581fdf4/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] FilmRise True Crime  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-646e489b58898bf3be94b325/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Ion Mystery  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62b45f15b4508e0eedacdf26/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Oxygen True Crime Archives  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6467891c73e5e029428f0e18/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] Real Crime  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-636d9d2d4ea1109a7d205a70/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [True Crime] REELZ Famous and Infamous  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64f0d3ddc2bc9b9001d46ea4/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [US News & Weather] BBC News (North America)  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-646fab0e43d6d6838db81a6a/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [US News & Weather] CBC News  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64c91830ea7db2f52688c52c/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [US News & Weather] CNN Headlines  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66b4fcc2530e39ea2ee79545/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [US News & Weather] Euronews  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-60089d90f682a3002c348299/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [US News & Weather] FRANCE 24  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-678fe7959407a53556d3e8eb/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [US News & Weather] News 12 New York  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc6f3a62b6f7b002e77ffaa/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [US News & Weather] Newsmax2  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fb81660b7ad2d002dcb7335/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [US News & Weather] Scripps News  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705dda2236e002d69f211/?X-Plex-Token=cZxgfvBHyPjysjGxbt3u
+  QUARANTINED [US News & Weather] The Reuters 60  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5eea71d65252710041e0ccbc/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [History & Docs] Ax Men by History  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c1ec0e0aa23f984207af82/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [History & Docs] BBC Earth  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6414a73254c537d12d8073d7/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [History & Docs] Curiosity NOW  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64831c8be3541c909e96d240/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [History & Docs] Deal Zone Presented By History  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c9724c5feb7b9655cb1950/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [History & Docs] Discovery Turbo TV  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6373bfe48e2036e4410ddb82/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [History & Docs] History and Warfare  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-635c5c6ac3585aefbd236576/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [History & Docs] Military Heroes Presented By History  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63ec15d6290593c3fc279f4a/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [History & Docs] Modern Innovations by History  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67ae8ad1a9b2dfa7f83e17d6/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [History & Docs] Modern Marvels by History  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97da7187b3c9f3581fdfd/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [History & Docs] Popular Science  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-656fb850cb7e8e6a9bc3f36e/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
+  QUARANTINED [Classic Cable & Sitcoms] E! Keeping Up  https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-645e328e3ea1d2d705ef8ab2/?X-Plex-Token=yNuR6BXTrvLriR4QxaS6
