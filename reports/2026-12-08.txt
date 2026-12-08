@@ -1,0 +1,2 @@
+[2026-12-08 21:37:46] total=228 dead=1 replaced=0 quarantined=1
+  QUARANTINED [US News & Weather] CNN  https://tvsen6.aynaott.com/cnn/index.m3u8
