@@ -135,7 +135,7 @@ https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8
 https://jmp2.uk/plu-65d92a8c8b24c80008e285c0.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Black News Channel" tvg-logo="https://i.imgur.com/oX5oR4d.png" group-title="US News & Weather",Black News Channel
 https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="USAJ30000041W" tvg-name="Bloomberg Originals" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" group-title="US News & Weather",Bloomberg Originals
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-68fafe0dae4af1c7478fbeec" tvg-name="Bloomberg Originals" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" group-title="US News & Weather",Bloomberg Originals
 https://bloomberg.com/media-manifest/streams/qt.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Bloomberg Originals SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" group-title="US News & Weather",Bloomberg Originals SD
 https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8
@@ -435,7 +435,7 @@ https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8
 https://jmp2.uk/stvp-US3300011V9
 #EXTINF:-1 tvg-id="6887aaade3703b7d42b64be8" tvg-name="The First 48 by A&E" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7b3bba03-eced-4e52-8627-407fb0406e0d/The_First_48_by_AE_channel_logo_white_RDX.png" group-title="Classic Cable & Sitcoms",The First 48 by A&E
 https://jmp2.uk/plu-6887aaade3703b7d42b64be8.m3u8
-#EXTINF:-1 tvg-id="USBD70000213" tvg-name="TMZ" tvg-logo="https://i.imgur.com/eLIe7Va.png" group-title="Classic Cable & Sitcoms",TMZ
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63e2ca44203bafbef831a152" tvg-name="TMZ" tvg-logo="https://i.imgur.com/eLIe7Va.png" group-title="Classic Cable & Sitcoms",TMZ
 https://jmp2.uk/stvp-USBD70000213
 #EXTINF:-1 tvg-id="" tvg-name="TNT West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Classic Cable & Sitcoms",TNT West
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
