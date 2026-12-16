@@ -2,3 +2,5 @@
   QUARANTINED [True Crime] Murder She Wrote  https://jmp2.uk/plu-6549337183595c000815ad05.m3u8
   QUARANTINED [US News & Weather] CBS News Colorado  https://jmp2.uk/plu-5eb1b12146cba40007aa7e5d.m3u8
   QUARANTINED [Classic Cable & Sitcoms] Classic TV: Families  https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
+[2026-12-16 19:42:55] total=222 dead=1 replaced=0 quarantined=1
+  QUARANTINED [True Crime] Law and Crime  https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
