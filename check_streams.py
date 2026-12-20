@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
 """Daily dead-stream checker + auto-replacer for curated.m3u.
 
-Flow:
-  1. Parse curated playlist.
-  2. Probe every stream URL concurrently (HLS-aware).
-  3. Retest the quarantine file: channels that probe live again are
-     resurrected into the playlist (without this the playlist only shrinks).
-  4. Refresh raw source playlists (unless --offline).
+Flow (the scheduled workflow invokes this script bare, so the daily
+pipeline lives here):
+  1. Refresh raw source playlists (unless --offline).
+  2. Rebuild curated.m3u from the sources (build.py) — without this the
+     playlist can only shrink. Skipped by --probe-only / --dry-run, or
+     when a non-default --playlist is given.
+  3. Probe every stream URL concurrently (HLS-aware).
+  4. Retest the quarantine file: channels that probe live again are
+     resurrected into the playlist (after the rebuild, so they survive it).
   5. For each dead channel: find a live replacement URL by name-match
      (exact first, then fuzzy) and verify the candidate actually plays.
   6. Replace what's fixable; quarantine the rest.
   7. Backup, rewrite playlist + quarantine, write report (URLs redacted).
 
 Stdlib only. Run manually:  ./check_streams.py
+Old behavior (probe only): ./check_streams.py --probe-only
 Report-only (no writes):    ./check_streams.py --dry-run
 Skip source refresh:        ./check_streams.py --offline
 Refresh sources only:       ./check_streams.py --refresh-only
@@ -250,7 +254,38 @@ def rotate_backup(path):
 
 # ---------------------------------------------------------------- main
 
+def run_pipeline_build():
+    """Rebuild curated.m3u from the refreshed sources via build.py.
+
+    The pre-rebuild playlist is backed up first. A failed build aborts the
+    run: build.py writes its output in one shot at the end, so the existing
+    playlist is still intact and nothing gets probed or rewritten.
+    """
+    import subprocess
+    if os.path.exists(PLAYLIST):
+        rotate_backup(PLAYLIST)
+    env = dict(os.environ, IPTV_HOME=BASE)
+    r = subprocess.run([sys.executable, os.path.join(BASE, "build.py")],
+                       env=env, capture_output=True, text=True)
+    print(r.stdout, end="")
+    if r.returncode != 0:
+        print(r.stderr, file=sys.stderr)
+        raise SystemExit(f"build.py failed ({r.returncode}); playlist left untouched")
+
 def run(args):
+    # Daily pipeline: refresh sources, then rebuild the playlist from them
+    # before probing. (Quarantine resurrection happens after the rebuild,
+    # inside the probe phase, so resurrected channels survive it.)
+    refreshed = False
+    if (not args.dry_run and not args.probe_only
+            and os.path.abspath(args.playlist) == os.path.abspath(PLAYLIST)):
+        if not args.offline:
+            print("Refreshing source playlists...")
+            refresh_raw()
+            refreshed = True
+        print("Rebuilding playlist from sources...")
+        run_pipeline_build()
+
     with open(args.playlist, encoding="utf-8") as f:
         header_line = f.readline().strip()
     entries = parse_m3u(open(args.playlist, encoding="utf-8").read())
@@ -306,7 +341,7 @@ def run(args):
                 print(f"  [{q['group']}] {q['name']}  {q['url']}")
         return
 
-    if not args.offline:
+    if not args.offline and not refreshed:
         print("Refreshing source playlists...")
         refresh_raw()
     index = load_raw_index()
@@ -434,6 +469,8 @@ def main():
     p.add_argument("--workers", type=int, default=20)
     p.add_argument("--min-ratio", type=float, default=0.85)
     p.add_argument("--offline", action="store_true", help="use cached raw playlists")
+    p.add_argument("--probe-only", action="store_true",
+                   help="skip the source rebuild; only probe/repair the existing playlist")
     p.add_argument("--refresh-only", action="store_true",
                    help="download source playlists into raw/ and exit")
     p.add_argument("--dry-run", action="store_true", help="report dead streams only")
