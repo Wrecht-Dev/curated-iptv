@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Trim the mjh.nz EPGs to only channels present in curated.m3u.
+"""Trim the FAST provider EPGs to only channels present in curated.m3u.
 
-1. Fetch per-provider guides from i.mjh.nz (Pluto/Plex/Samsung/Roku).
-2. Match mjh channels to curated channel names (normalized).
+1. Fetch per-provider guides (mjh.nz for Pluto/Plex/Samsung/Roku, plus the
+   BuddyChewChew generator guides for Tubi/Xumo/LG/LocalNow — the same
+   generator family the playlists come from; mixed .xml.gz and plain .xml).
+2. Match guide channels to curated channel names (normalized).
 3. Write site-ready trimmed guide: epg.xml.gz + epg.xml (both formats).
-4. Stamp the best-matching mjh channel id into curated.m3u tvg-id attributes.
+4. Stamp the best-matching guide channel id into curated.m3u tvg-id
+   attributes; channels with no guide match keep any canonical tvg-id the
+   source playlist already carried.
 
 Run AFTER check_streams.py, BEFORE gen_site.py. Stdlib only.
 """
@@ -24,6 +28,10 @@ SRC = [
     "https://i.mjh.nz/Plex/us.xml.gz",
     "https://i.mjh.nz/SamsungTVPlus/us.xml.gz",
     "https://i.mjh.nz/Roku/all.xml.gz",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml",
+    "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz",
+    "https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_us.xml",
+    "https://raw.githubusercontent.com/BuddyChewChew/localnow-playlist-generator/main/epg.xml",
 ]
 
 def fetch_epg():
@@ -38,8 +46,15 @@ def fetch_epg():
             print(f"  ! EPG fetch failed: {url}: {e}")
     return blobs
 
+def open_epg(blob):
+    """File-like XML stream for a guide blob, gzipped or plain."""
+    bio = io.BytesIO(blob)
+    if blob[:2] == b"\x1f\x8b":
+        return gzip.open(bio)
+    return bio
+
 def merge_streams(blobs):
-    return [io.BytesIO(b) for b in blobs]
+    return [open_epg(b) for b in blobs]
 
 def main():
     from check_streams import serialize
@@ -51,25 +66,33 @@ def main():
     print(f"source EPG: {len(data)} files")
 
     kept_channels, kept_programmes = [], []
-    prog_counts = Counter()  # mjh id -> programme count
+    prog_counts = Counter()  # guide id -> programme count
     for bio in merge_streams(data):
-        with gzip.open(bio) as f:
-            for event, elem in ET.iterparse(f, events=("end",)):
-                if elem.tag == "channel":
-                    hit = None
-                    for d in elem.findall("display-name"):
-                        k = norm_key(d.text or "")
-                        if k in wanted:
-                            hit = k
-                            break
-                    if hit:
-                        kept_channels.append((elem.get("id", ""), hit, elem))
-                        pass          # kept: leave intact for serialization
-                    else:
-                        elem.clear()  # dropped: free subtree
-                elif elem.tag == "programme":
-                    prog_counts[elem.get("channel", "")] += 1
-                    elem.clear()      # counted only; content not needed here
+        kc_mark, pc_mark = len(kept_channels), Counter(prog_counts)
+        try:
+            with bio as f:
+                for event, elem in ET.iterparse(f, events=("end",)):
+                    if elem.tag == "channel":
+                        hit = None
+                        for d in elem.findall("display-name"):
+                            k = norm_key(d.text or "")
+                            if k in wanted:
+                                hit = k
+                                break
+                        if hit:
+                            kept_channels.append((elem.get("id", ""), hit, elem))
+                            pass          # kept: leave intact for serialization
+                        else:
+                            elem.clear()  # dropped: free subtree
+                    elif elem.tag == "programme":
+                        prog_counts[elem.get("channel", "")] += 1
+                        elem.clear()      # counted only; content not needed here
+        except ET.ParseError as e:
+            # one malformed guide must not kill the whole run; roll back its
+            # partial contributions so it behaves exactly like a failed fetch
+            del kept_channels[kc_mark:]
+            prog_counts = pc_mark
+            print(f"  ! EPG source skipped (malformed XML): {e}")
 
     # dedupe ids across provider files (first key wins per id)
     kept_ids = {}
@@ -81,15 +104,20 @@ def main():
     kept_programmes = []
     seen_prog = set()
     for bio in merge_streams(data):
-        with gzip.open(bio) as f:
-            for event, elem in ET.iterparse(f, events=("end",)):
-                if elem.tag == "programme":
-                    cid = elem.get("channel", "")
-                    if cid in kept_ids and (cid, elem.get("start")) not in seen_prog:
-                        seen_prog.add((cid, elem.get("start")))
-                        kept_programmes.append(elem)   # kept: leave intact
-                    else:
-                        elem.clear()                   # dropped: free subtree
+        kp_mark = len(kept_programmes)
+        try:
+            with bio as f:
+                for event, elem in ET.iterparse(f, events=("end",)):
+                    if elem.tag == "programme":
+                        cid = elem.get("channel", "")
+                        if cid in kept_ids and (cid, elem.get("start")) not in seen_prog:
+                            seen_prog.add((cid, elem.get("start")))
+                            kept_programmes.append(elem)   # kept: leave intact
+                        else:
+                            elem.clear()                   # dropped: free subtree
+        except ET.ParseError as e:
+            del kept_programmes[kp_mark:]
+            print(f"  ! EPG source skipped (malformed XML): {e}")
 
     # best (richest) mjh id per curated channel
     best = {}
@@ -121,10 +149,12 @@ def main():
     print(f"trimmed guide: {n_out_chan} channels, {n_out_prog} programmes, "
           f"{os.path.getsize(EPG_OUT)/1e6:.1f} MB gz / {os.path.getsize(EPG_PLAIN)/1e6:.1f} MB xml")
 
-    # stamp tvg-id into curated.m3u
+    # stamp tvg-id into curated.m3u: a guide-matched id wins; when no guide
+    # covers the channel, keep the canonical id the source playlist carried
+    # (build.py preserves it) instead of blanking the attribute.
     for e in curated:
         k = norm_key(e["name"])
-        e["tvg_id"] = best.get(k, "")
+        e["tvg_id"] = best.get(k, "") or e.get("tvg_id", "")
     header = '#EXTM3U x-tvg-url="%s"' % "https://wrecht-dev.github.io/curated-iptv/epg.xml.gz"
     out_lines = [header]
     groups = []
