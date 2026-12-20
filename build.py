@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Build a genre-curated M3U from raw FAST/iptv-org playlists."""
+"""Build a genre-curated M3U from raw FAST/iptv-org playlists.
+
+Inputs are the files in raw/ — populated by `check_streams.py
+--refresh-only` (its RAW_SOURCES list is the source registry). Set
+IPTV_HOME to the repo root when running outside a home checkout (CI does).
+"""
 import re, glob, os
 
 RAW = os.environ.get("IPTV_HOME") or os.path.expanduser("~/iptv-cur")
@@ -74,6 +79,13 @@ EXCLUDE = re.compile(
 
 TAG = re.compile(r"\s*\((?:\d{3,4}p|United States|US|Not 24/7)\)|\s*\[(?:Geo-blocked|Not 24/7)\]", re.I)
 
+# Downloaded sources that are replacement-pool / EPG backfill only, never
+# curation inputs. LocalNow's 500+ channels are local affiliate feeds; as a
+# build input they flood US News & Weather (245 channels with it, 85
+# without). It stays in check_streams.RAW_SOURCES (replacement candidates)
+# and in epg_match.SRC (guide data).
+BUILD_SKIP = {"localnow.m3u"}
+
 def clean(name):
     """Normalize apostrophes/ampersands, strip tags -> clean display + dedupe key."""
     name = name.replace("\u2019", "'").replace("\u2018", "'").replace(" & ", " and ")
@@ -106,10 +118,16 @@ def get_logo(extinf):
     m = re.search(r'tvg-logo="([^"]*)"', extinf)
     return m.group(1) if m else ""
 
+def get_tvg_id(extinf):
+    m = re.search(r'tvg-id="([^"]*)"', extinf)
+    return m.group(1) if m else ""
+
 def main():
     seen = {}          # dedupe-key -> (clean_name, extinf, url)
     for gname, pats in GROUPS:
         for path in sorted(glob.glob(os.path.join(RAW, "*.m3u"))):
+            if os.path.basename(path) in BUILD_SKIP:
+                continue
             for extinf, url in parse(path):
                 raw_name = get_name(extinf)
                 n = clean(raw_name)
@@ -126,7 +144,12 @@ def main():
     buckets = {g: [] for g, _ in GROUPS}
     for key, (n, extinf, url, gname) in seen.items():
         logo = get_logo(extinf)
-        e = (f'#EXTINF:-1 tvg-name="{n}" tvg-logo="{logo}" '
+        # carry the source's canonical tvg-id through when it provides one
+        # (iptv-org entries do) instead of discarding it; epg_match.py still
+        # overrides it with a guide-matched id when one resolves.
+        tid = get_tvg_id(extinf)
+        id_attr = f'tvg-id="{tid}" ' if tid else ""
+        e = (f'#EXTINF:-1 {id_attr}tvg-name="{n}" tvg-logo="{logo}" '
              f'group-title="{gname}",{n}')
         buckets[gname].append((n.lower(), e, url))
 
