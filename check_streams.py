@@ -4,15 +4,18 @@
 Flow:
   1. Parse curated playlist.
   2. Probe every stream URL concurrently (HLS-aware).
-  3. Refresh raw source playlists (unless --offline).
-  4. For each dead channel: find a live replacement URL by name-match
+  3. Retest the quarantine file: channels that probe live again are
+     resurrected into the playlist (without this the playlist only shrinks).
+  4. Refresh raw source playlists (unless --offline).
+  5. For each dead channel: find a live replacement URL by name-match
      (exact first, then fuzzy) and verify the candidate actually plays.
-  5. Replace what's fixable; quarantine the rest.
-  6. Backup, rewrite playlist, write report.
+  6. Replace what's fixable; quarantine the rest.
+  7. Backup, rewrite playlist + quarantine, write report (URLs redacted).
 
 Stdlib only. Run manually:  ./check_streams.py
 Report-only (no writes):    ./check_streams.py --dry-run
 Skip source refresh:        ./check_streams.py --offline
+Refresh sources only:       ./check_streams.py --refresh-only
 Built-in logic tests:       ./check_streams.py --self-test
 """
 import argparse, difflib, os, re, shutil, sys, time, urllib.parse, urllib.request
@@ -35,6 +38,10 @@ RAW_SOURCES = [
     "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_us.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_us.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_playlist.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_us.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/localnow-playlist-generator/main/localnow.m3u",
     "https://iptv-org.github.io/iptv/countries/us.m3u",
 ]
 
@@ -118,6 +125,41 @@ def fetch(url, timeout, max_bytes=262144):
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.status, r.headers.get("Content-Type", ""), r.read(max_bytes), r.geturl()
 
+def fetch_full(url, timeout, cap=64 * 1024 * 1024):
+    """Read the ENTIRE response body (chunked, sanity-capped).
+
+    For source playlist downloads only: the probe cap above (256 KB) cut
+    large sources off mid-file, silently dropping their tail channels from
+    the replacement pool. Probing keeps the cap; downloads must not.
+    """
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        chunks, total = [], 0
+        while True:
+            chunk = r.read(1 << 18)
+            if not chunk:
+                break
+            chunks.append(chunk)
+            total += len(chunk)
+            if total > cap:
+                raise ValueError(f"download exceeds {cap} bytes: {url}")
+        return r.status, r.headers.get("Content-Type", ""), b"".join(chunks), r.geturl()
+
+SENSITIVE_PARAM = re.compile(r"token|api[-_]?key|auth|passw|secret|session", re.I)
+
+def redact_url(url):
+    """Mask credential parameter values before a URL lands in a report file
+    (reports are committed to a public repo; stream URLs may carry tokens)."""
+    try:
+        parts = urllib.parse.urlsplit(url)
+        if not parts.query:
+            return url
+        q = [(k, "REDACTED" if SENSITIVE_PARAM.search(k) else v)
+             for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)]
+        return urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(q)))
+    except Exception:
+        return re.sub(r"([?&][^=&#\s]+)=[^&#\s]+", r"\1=REDACTED", url)
+
 def first_variant(body, base_url):
     """If body is a master playlist, return the first variant URL."""
     lines = body.decode("utf-8", "replace").splitlines()
@@ -162,7 +204,7 @@ def refresh_raw(timeout=60):
     for url in RAW_SOURCES:
         dest = os.path.join(RAW_DIR, re.sub(r"[^A-Za-z0-9._-]", "_", url.split("/")[-1]))
         try:
-            _, _, data, _ = fetch(url, timeout)
+            _, _, data, _ = fetch_full(url, timeout)
             with open(dest, "wb") as f:
                 f.write(data)
         except Exception as e:
@@ -227,7 +269,29 @@ def run(args):
 
     dead = [e for e in entries if not results[e["url"]]]
     print(f"  alive: {len(entries) - len(dead)}   dead: {len(dead)}")
-    if not dead:
+
+    # --- quarantine resurrection: retest previously quarantined channels.
+    # Any that probe live again return to the playlist; the rest stay
+    # quarantined. Without this the playlist can only ever shrink.
+    q_entries = []
+    if os.path.exists(QUARANTINE):
+        q_entries = parse_m3u(open(QUARANTINE, encoding="utf-8").read())
+    in_playlist = {e["url"] for e in entries} | {norm_key(e["name"]) for e in entries}
+    q_candidates = [q for q in q_entries
+                    if q["url"] not in in_playlist
+                    and norm_key(q["name"]) not in in_playlist]
+    resurrected, q_still_dead = [], []
+    if q_candidates:
+        print(f"Retesting {len(q_candidates)} quarantined channels...")
+        with ThreadPoolExecutor(max_workers=args.workers) as pool:
+            qfuts = {pool.submit(probe, q["url"], args.timeout): q for q in q_candidates}
+            for fut in as_completed(qfuts):
+                q = qfuts[fut]
+                (resurrected if fut.result() else q_still_dead).append(q)
+        for q in resurrected:
+            print(f"  resurrected: {q['name']}")
+
+    if not dead and not resurrected:
         write_report(len(entries), [], [], args.dry_run)
         print("All streams healthy. Nothing to do.")
         return
@@ -236,6 +300,10 @@ def run(args):
         print("\nDEAD (dry run, no changes):")
         for e in dead:
             print(f"  [{e['group']}] {e['name']}  {e['url']}")
+        if resurrected:
+            print("\nWOULD RESURRECT (dry run, no changes):")
+            for q in resurrected:
+                print(f"  [{q['group']}] {q['name']}  {q['url']}")
         return
 
     if not args.offline:
@@ -260,27 +328,41 @@ def run(args):
             quarantined.append(e)
             print(f"  quarantined: {e['name']}")
 
+    # resurrected channels rejoin the playlist alongside the survivors
+    keep.extend(resurrected)
+
     # write playlist in original order, stable groups
     order = {id(e): i for i, e in enumerate(entries)}
-    keep.sort(key=lambda e: order[id(e)])
+    keep.sort(key=lambda e: order.get(id(e), len(entries)))
     rotate_backup(args.playlist)
     with open(args.playlist, "w", encoding="utf-8") as f:
         f.write(serialize(keep, global_hdr or serialize.__defaults__[0]))
-    with open(QUARANTINE, "a", encoding="utf-8") as f:
-        f.write(serialize(quarantined))
-    write_report(len(entries), dead, replaced, False, quarantined)
+    # quarantine file is rewritten (not appended): still-dead holdovers plus
+    # today's newly quarantined, deduped by URL
+    remaining_q, seen_q = [], set()
+    for q in q_still_dead + quarantined:
+        if q["url"] not in seen_q:
+            seen_q.add(q["url"])
+            remaining_q.append(q)
+    with open(QUARANTINE, "w", encoding="utf-8") as f:
+        f.write(serialize(remaining_q))
+    write_report(len(entries), dead, replaced, False, quarantined, resurrected)
 
-def write_report(total, dead, replaced, dry, quarantined=None):
+def write_report(total, dead, replaced, dry, quarantined=None, resurrected=None):
     os.makedirs(REPORT_DIR, exist_ok=True)
     path = os.path.join(REPORT_DIR, f"{datetime.now():%Y-%m-%d}.txt")
     with open(path, "a", encoding="utf-8") as f:
         f.write(f"[{datetime.now():%Y-%m-%d %H:%M:%S}] "
                 f"total={total} dead={len(dead)} replaced={len(replaced)} "
-                f"quarantined={len(quarantined or [])}{' (dry-run)' if dry else ''}\n")
+                f"quarantined={len(quarantined or [])} "
+                f"resurrected={len(resurrected or [])}{' (dry-run)' if dry else ''}\n")
         for name, old, new, r in replaced:
-            f.write(f"  REPLACED {name}\n    old: {old}\n    new: {new} (match {r:.0%})\n")
+            f.write(f"  REPLACED {name}\n    old: {redact_url(old)}\n"
+                    f"    new: {redact_url(new)} (match {r:.0%})\n")
         for e in (quarantined or []):
-            f.write(f"  QUARANTINED [{e['group']}] {e['name']}  {e['url']}\n")
+            f.write(f"  QUARANTINED [{e['group']}] {e['name']}  {redact_url(e['url'])}\n")
+        for e in (resurrected or []):
+            f.write(f"  RESURRECTED [{e['group']}] {e['name']}  {redact_url(e['url'])}\n")
     print(f"Report: {path}")
 
 def self_test():
@@ -309,6 +391,38 @@ def self_test():
     url, r = find_replacement("Cartoon Network East", fake, 0.85)
     assert url == "http://c/w" and r >= 0.85
     assert find_replacement("Totally Unrelated Show", fake, 0.85)[0] is None
+    # credential redaction for report output
+    assert "SECRET" not in redact_url("https://h/x.m3u8?X-Plex-Token=SECRET&foo=bar")
+    assert "foo=bar" in redact_url("https://h/x.m3u8?X-Plex-Token=SECRET&foo=bar")
+    assert redact_url("https://h/x.m3u8") == "https://h/x.m3u8"
+    # full-download regression: a source larger than the 256 KB probe cap
+    # must download whole and parse to its full channel count
+    import threading
+    from http.server import BaseHTTPRequestHandler, HTTPServer
+    big = "#EXTM3U\n" + "".join(
+        f'#EXTINF:-1 tvg-name="Ch {i}" group-title="G",Ch {i}\nhttp://x/{i}.m3u8\n'
+        for i in range(4000))  # ~280 KB > 262144-byte cap
+    class _H(BaseHTTPRequestHandler):
+        def do_GET(self):
+            body = big.encode()
+            self.send_response(200)
+            self.send_header("Content-Type", "application/vnd.apple.mpegurl")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+        def log_message(self, *a):
+            pass
+    srv = HTTPServer(("127.0.0.1", 0), _H)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    try:
+        url = f"http://127.0.0.1:{srv.server_address[1]}/big.m3u"
+        _, _, data, _ = fetch_full(url, 10)
+        assert len(data) == len(big.encode()), (len(data), len(big.encode()))
+        assert len(parse_m3u(data.decode())) == 4000
+        _, _, capped, _ = fetch(url, 10)
+        assert len(capped) == 262144  # probe path still caps reads
+    finally:
+        srv.shutdown()
     print("self-test: all assertions passed")
 
 def main():
@@ -320,6 +434,8 @@ def main():
     p.add_argument("--workers", type=int, default=20)
     p.add_argument("--min-ratio", type=float, default=0.85)
     p.add_argument("--offline", action="store_true", help="use cached raw playlists")
+    p.add_argument("--refresh-only", action="store_true",
+                   help="download source playlists into raw/ and exit")
     p.add_argument("--dry-run", action="store_true", help="report dead streams only")
     p.add_argument("--self-test", action="store_true")
     args = p.parse_args()
@@ -328,6 +444,11 @@ def main():
         globals()["RAW_DIR"] = args.raw_dir
     if args.self_test:
         self_test()
+        return
+    if args.refresh_only:
+        print("Refreshing source playlists...")
+        refresh_raw()
+        print(f"Sources downloaded to {RAW_DIR}")
         return
     run(args)
 
