@@ -2,6 +2,12 @@ raw/*.m3u
 raw/*.m3u8
 site/
 backups/
-quarantine.m3u
 __pycache__/
 *.pyc
+# uncompressed EPG twin: published to Pages from the working tree by
+# gen_site.py, but no longer committed daily (epg.xml.gz is the artifact
+# of record). The workflow also `git rm --cached` it once to untrack it.
+# NOTE: quarantine.m3u is deliberately tracked — the daily checker retests
+# it and resurrects channels that probe live again; ignoring it would
+# discard the quarantine at every CI checkout.
+/epg.xml
