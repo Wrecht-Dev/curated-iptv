@@ -1,0 +1,52 @@
+[2026-12-27 16:43:30] total=359 dead=31 replaced=10 quarantined=21 resurrected=0
+  REPLACED CBS News Bay Area
+    old: https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8
+    new: https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2FlaLJwH1nS2KQAUQTF8z1Cg%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&app_version=0.0.0&height=1080&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36&width=1920 (match 100%)
+  REPLACED CBS News Boston
+    old: https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/master.m3u8
+    new: https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2FdHA193vxQ_WqZNVoC-W5MA%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36&width=1920&app_version=0.0.0&height=1080&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal (match 100%)
+  REPLACED CBS News Chicago
+    old: https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8
+    new: https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2F_xQBtL7ZSEClkNebaXzn8w%2Fmaster.m3u8&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36&width=1920&app_version=0.0.0&height=1080 (match 100%)
+  REPLACED CBS News Colorado
+    old: https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8
+    new: https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2FE9CkyheTSKeGiOiICU_JBQ%2Fmaster.m3u8&imafw_csid=desktop_web&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36&width=1920&app_version=0.0.0&height=1080&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal (match 100%)
+  REPLACED CBS News Detroit
+    old: https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8
+    new: https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2FxnyAMOsfSV2J1b-A3nROFQ%2Fmaster.m3u8&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36&width=1920&app_version=0.0.0&height=1080 (match 100%)
+  REPLACED CBS News Los Angeles
+    old: https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8
+    new: https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2FK_2aA7OVRTacJJli1oSi8w%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36&width=1920&app_version=0.0.0&height=1080&ip_addr=187.14.239.54 (match 100%)
+  REPLACED CBS News Miami
+    old: https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8
+    new: https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2F_yODrBHESGSzPe3dqW4gGg%2Fmaster.m3u8&width=1920&app_version=0.0.0&height=1080&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36 (match 100%)
+  REPLACED CBS News Minnesota
+    old: https://cbsn-min.cbsnstream.cbsnews.com/out/v1/76518f06941246ba810c8d175600bf74/master.m3u8
+    new: https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2Fc0XucO32RNKG8oeQ351a4Q%2Fmaster.m3u8&imafw_csid=desktop_web&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36&width=1920&app_version=0.0.0&height=1080&ip_addr=187.14.239.54 (match 100%)
+  REPLACED CBS News New York
+    old: https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8
+    new: https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2FjeTDC610T-OSPdiWhcl0Pg%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36&width=1920&app_version=0.0.0&height=1080&ip_addr=187.14.239.54 (match 100%)
+  REPLACED CBS News Pittsburgh
+    old: https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8
+    new: https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2Fmir-uZYjTu6-8JLMHBTKhQ%2Fmaster.m3u8&height=1080&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36&width=1920&app_version=0.0.0 (match 100%)
+  QUARANTINED [Cartoons & Kids] Cartoon Network West  http://212.5.144.156:8080/cartoon/index.m3u8
+  QUARANTINED [Cartoons & Kids] FMH Kids  http://38.87.224.19:2220/play/a03u/index.m3u8
+  QUARANTINED [Cartoons & Kids] Lost Cartoon Treasures  https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8
+  QUARANTINED [Cartoons & Kids] NCM Educational and Kids Channel  https://reflect-npa.cablecast.tv/live-9/live/live.m3u8
+  QUARANTINED [Cartoons & Kids] Strawberry Shortcake  https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8
+  QUARANTINED [True Crime] Forensic Files  https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8
+  QUARANTINED [True Crime] Investigation Discovery  http://212.5.144.156:8080/id/index.m3u8
+  QUARANTINED [True Crime] Universal Crime  http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8
+  QUARANTINED [True Crime] Unsolved Mysteries  https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8
+  QUARANTINED [US News & Weather] CNN  https://tvsen6.aynaott.com/cnn/index.m3u8
+  QUARANTINED [US News & Weather] CNN HD  http://212.5.144.156:8080/cnn/index.m3u8
+  QUARANTINED [US News & Weather] Fox News Channel  https://p14.usnlive.com/stream/foxnews.m3u8
+  QUARANTINED [US News & Weather] Newsy  https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
+  QUARANTINED [History & Docs] History  http://212.5.144.156:8080/history/index.m3u8
+  QUARANTINED [History & Docs] Military History  https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2
+  QUARANTINED [History & Docs] National Geographic  http://212.5.144.156:8080/natgeo/index.m3u8
+  QUARANTINED [Classic Cable & Sitcoms] Family Feud  https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8
+  QUARANTINED [Classic Cable & Sitcoms] FilmRise Free Movies  https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8
+  QUARANTINED [Classic Cable & Sitcoms] TNT  http://212.5.144.156/tnt/index.m3u8
+  QUARANTINED [Classic Cable & Sitcoms] Universal Comedy  http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
+  QUARANTINED [Classic Cable & Sitcoms] Xumo Free Westerns  https://d6b383jzkrtyn.cloudfront.net/hls/master.m3u8
