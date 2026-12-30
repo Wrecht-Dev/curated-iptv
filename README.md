@@ -37,3 +37,7 @@ python3 build.py                  # rebuild curated.m3u from raw sources
 python3 check_streams.py --dry-run  # report dead streams only
 python3 check_streams.py          # probe + repair in place
 ```
+
+## Licence
+
+No licence has been chosen for this repository. The playlists aggregate stream URLs published by third-party FAST providers and iptv-org; the streams themselves belong to their respective owners.
