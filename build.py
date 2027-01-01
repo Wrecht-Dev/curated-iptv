@@ -5,7 +5,7 @@ Inputs are the files in raw/ — populated by `check_streams.py
 --refresh-only` (its RAW_SOURCES list is the source registry). Set
 IPTV_HOME to the repo root when running outside a home checkout (CI does).
 """
-import re, glob, os
+import re, glob, os, urllib.parse
 
 RAW = os.environ.get("IPTV_HOME") or os.path.expanduser("~/iptv-cur")
 RAW = os.path.join(RAW, "raw")
@@ -95,6 +95,26 @@ def clean(name):
         name = TAG.sub("", name).strip()
     return re.sub(r"\s+", " ", name)
 
+SENSITIVE_PARAM = re.compile(r"token|api[-_]?key|auth|passw|secret|session", re.I)
+
+def strip_sensitive_params(url):
+    """Remove credential query parameters from a stream URL entirely.
+
+    Some upstream source playlists embed a shared credential parameter in
+    every stream URL; the built playlist is committed to a public repo, so
+    credentials must never pass through (mirrors check_streams.py).
+    """
+    try:
+        parts = urllib.parse.urlsplit(url)
+        if not parts.query:
+            return url
+        q = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
+             if not SENSITIVE_PARAM.search(k)]
+        return urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(q)))
+    except Exception:
+        return re.sub(r"([?&])[^=&#\s]*?(?:token|api[-_]?key|auth|passw|secret|session)[^=&#\s]*=[^&#\s]*&?",
+                      r"\1", url, flags=re.I).rstrip("?&")
+
 def parse(path):
     entries = []
     with open(path, encoding="utf-8", errors="replace") as f:
@@ -105,7 +125,7 @@ def parse(path):
         if ln.startswith("#EXTINF"):
             extinf = ln
         elif extinf and ln and not ln.startswith("#"):
-            entries.append((extinf, ln))
+            entries.append((extinf, strip_sensitive_params(ln)))
             extinf = None
     return entries
 
