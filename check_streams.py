@@ -31,6 +31,14 @@ BASE = os.environ.get("IPTV_HOME") or os.path.dirname(os.path.abspath(__file__))
 PLAYLIST = os.path.join(BASE, "curated.m3u")
 RAW_DIR = os.path.join(BASE, "raw")
 QUARANTINE = os.path.join(BASE, "quarantine.m3u")
+
+# URLs the CI probe cannot reach but which are verified live from the
+# playlist consumer's own egress (CDN properties that reject datacenter
+# IPs). Exempt channels skip the probe and are always kept; drop an entry
+# here once its stream dies for real.
+PROBE_EXEMPT_URLS = {
+    "https://jmp2.uk/stvp-USBD300017KE",  # ABC (WABC New York) - Samsung TV Plus / Akamai
+}
 REPORT_DIR = os.path.join(BASE, "reports")
 BACKUPS = os.path.join(BASE, "backups")
 KEEP_BACKUPS = 5
@@ -301,6 +309,10 @@ def run(args):
         for fut in as_completed(futs):
             e = futs[fut]
             results[e["url"]] = fut.result()
+
+    for e in entries:
+        if e["url"] in PROBE_EXEMPT_URLS:
+            results[e["url"]] = True
 
     dead = [e for e in entries if not results[e["url"]]]
     print(f"  alive: {len(entries) - len(dead)}   dead: {len(dead)}")
