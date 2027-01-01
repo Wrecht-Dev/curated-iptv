@@ -28,7 +28,7 @@ GROUPS = [
         r"reelz", r"bloodline", r"new detectives", r"people magazine",
     ]),
     ("US News & Weather", [
-        r"abc news", r"cbs news", r"nbc news", r"fox news", r"fox weather",
+        r"abc news", r"abc7 new york", r"cbs news", r"nbc news", r"fox news", r"fox weather",
         r"accuweather", r"weather", r"\bcnn\b", r"msnbc", r"newsy", r"bloomberg",
         r"cnbc", r"newsmax", r"oann", r"euronews", r"france 24", r"al jazeera",
         r"\bdw\b", r"c-?span", r"reuters", r"sky news", r"\bnews\b", r"nasa",
@@ -109,6 +109,10 @@ def parse(path):
             extinf = None
     return entries
 
+# Display-name overrides for channels whose raw name is not how the
+# lineup presents them (station branding vs. network/affiliate name).
+RENAMES = {"ABC7 New York": "ABC (WABC New York)"}
+
 def get_name(extinf):
     # strip attributes so commas in display names survive
     stripped = re.sub(r'\s+\S+="[^"]*"', "", extinf)
@@ -130,7 +134,7 @@ def main():
                 continue
             for extinf, url in parse(path):
                 raw_name = get_name(extinf)
-                n = clean(raw_name)
+                n = RENAMES.get(clean(raw_name), clean(raw_name))
                 key = n.lower()
                 if not n or EXCLUDE.search(n):
                     continue
