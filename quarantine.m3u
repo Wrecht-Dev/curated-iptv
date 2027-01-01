@@ -1,16 +1,16 @@
 #EXTM3U x-tvg-url="https://i.mjh.nz/all/epg.xml.gz,https://i.mjh.nz/PlutoTV/us.xml.gz,https://i.mjh.nz/Plex/us.xml.gz,https://i.mjh.nz/SamsungTVPlus/us.xml.gz,https://i.mjh.nz/Roku/all.xml.gz"
 
-# --- US News & Weather (73) ---
+# --- US News & Weather (83) ---
 #EXTINF:-1 tvg-id="AlabamaWeatherNetwork.us@SD" tvg-name="Alabama Weather Network" tvg-logo="" group-title="US News & Weather",Alabama Weather Network
 https://alwxnet-ott-proxy.cloud9streaming.com/alwxnet/live/playlist.m3u8
-#EXTINF:-1 tvg-id="578084" tvg-name="WEWS Cleveland News 5" tvg-logo="https://canvas-lb.tubitv.com/opts/akCVHuSLZLd3zQ==/21de67c5-13a9-4d90-ac8a-5bdd60c4b402/CHgQeDoFMS4xLjlAAQ==" group-title="US News & Weather",WEWS Cleveland News 5
-https://live-manifest.production-public.tubi.io/live/8d23d0bb-aa38-4d7c-ac11-4a98fa858d0c/playlist.m3u8
 #EXTINF:-1 tvg-id="650246" tvg-name="Boston 25 News (WFXT)" tvg-logo="https://canvas-lb.tubitv.com/opts/zVb3CsyXl9allw==/2fd3a059-1ded-492f-aa65-96a8e6213f1b/CHgQeDoFMS4xLjlAAQ==" group-title="US News & Weather",Boston 25 News (WFXT)
 https://live-manifest.production-public.tubi.io/live/15d004a2-2209-4260-866f-972b9c1c6d6c/playlist.m3u8
 #EXTINF:-1 tvg-id="646485" tvg-name="KPNX Phoenix 12 News" tvg-logo="https://canvas-lb.tubitv.com/opts/AQmHlqD2DW_w9g==/b76eb6a0-df6b-4688-b5f8-de1a2a23430d/CHgQeDoFMS4xLjlAAQ==" group-title="US News & Weather",KPNX Phoenix 12 News
 https://live-manifest.production-public.tubi.io/live/68c66ccb-444f-46d4-bcbf-37511338b170/playlist.m3u8
 #EXTINF:-1 tvg-id="578085" tvg-name="WXYZ Detroit 7 Action News" tvg-logo="https://canvas-lb.tubitv.com/opts/yG0WnzS_3bm65Q==/9b136cff-e70a-4a55-9cc4-30b318851cef/CHgQeDoFMS4xLjlAAQ==" group-title="US News & Weather",WXYZ Detroit 7 Action News
 https://live-manifest.production-public.tubi.io/live/b2dea570-a954-4520-a9ba-cf02b0aad3b7/playlist.m3u8
+#EXTINF:-1 tvg-id="578084" tvg-name="WEWS Cleveland News 5" tvg-logo="https://canvas-lb.tubitv.com/opts/akCVHuSLZLd3zQ==/21de67c5-13a9-4d90-ac8a-5bdd60c4b402/CHgQeDoFMS4xLjlAAQ==" group-title="US News & Weather",WEWS Cleveland News 5
+https://live-manifest.production-public.tubi.io/live/8d23d0bb-aa38-4d7c-ac11-4a98fa858d0c/playlist.m3u8
 #EXTINF:-1 tvg-id="US17000141O" tvg-name="13 News Now" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US17000141O_20261215T094709.png" group-title="US News & Weather",13 News Now
 https://jmp2.uk/stvp-US17000141O
 #EXTINF:-1 tvg-id="US2400003DG" tvg-name="24/7 Now News Dayton" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US2400003DG_20260421T143936.png" group-title="US News & Weather",24/7 Now News Dayton
@@ -33,6 +33,14 @@ https://jmp2.uk/rok-1672824c4fd55e5dbfcb57f147910270.m3u8
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-646fab0e43d6d6838db81a6a/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64c91830ea7db2f52688c52c" tvg-name="CBC News" tvg-logo="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/d300a0c0dd6ffb82aca554ff87e8a364.png" group-title="US News & Weather",CBC News
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64c91830ea7db2f52688c52c/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
+#EXTINF:-1 tvg-id="USBD5100001W6" tvg-name="CBS2 News Salt Lake" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD5100001W6_20260421T144024.png" group-title="US News & Weather",CBS2 News Salt Lake
+https://jmp2.uk/stvp-USBD5100001W6
+#EXTINF:-1 tvg-id="307cbde3d30957828ff68b3b979d6958" tvg-name="Channel 3 Eyewitness News" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/307cbde3d30957828ff68b3b979d6958/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1746558269828_WFSB_EPG_Hud_LogoWFSB_HUD_logo_260x147_Centered.png" group-title="US News & Weather",Channel 3 Eyewitness News
+https://jmp2.uk/rok-307cbde3d30957828ff68b3b979d6958.m3u8
+#EXTINF:-1 tvg-id="USAJ3504714A" tvg-name="Cheddar News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504714A_20260610T182304SQUARE.png" group-title="US News & Weather",Cheddar News
+https://jmp2.uk/stvp-USAJ3504714A
+#EXTINF:-1 tvg-id="d0d9af56b7735c318b66afe21089d028" tvg-name="Cleveland 19 News Plus" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d0d9af56b7735c318b66afe21089d028/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1684345937107_WOIO_EPG%2526Hud_LogoWOIO_HUD_logo_260x147.png" group-title="US News & Weather",Cleveland 19 News Plus
+https://jmp2.uk/rok-d0d9af56b7735c318b66afe21089d028.m3u8
 #EXTINF:-1 tvg-id="CNN.us@SD" tvg-name="CNN" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="US News & Weather",CNN
 https://tvsen6.aynaott.com/cnn/index.m3u8
 #EXTINF:-1 tvg-id="CNNHeadlinesInternational.us@SD" tvg-name="CNN Headlines International" tvg-logo="https://i.imgur.com/VgnnsuF.png" group-title="US News & Weather",CNN Headlines International
@@ -79,36 +87,48 @@ https://jmp2.uk/rok-5c8d77c2f6b85da3a7e74223b769ef5c.m3u8
 https://jmp2.uk/stvp-US4100009LE
 #EXTINF:-1 tvg-id="US600006BT" tvg-name="KSNV News Las Vegas" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US600006BT_20260421T144134.png" group-title="US News & Weather",KSNV News Las Vegas
 https://jmp2.uk/stvp-US600006BT
-#EXTINF:-1 tvg-id="US3800006HR" tvg-name="KTNV 13 Action News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3800006HR_20260421T143744.png" group-title="US News & Weather",KTNV 13 Action News
-https://jmp2.uk/stvp-US3800006HR
-#EXTINF:-1 tvg-id="USBC10000037I" tvg-name="NBC Boston News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC10000037I_20261125T213738.png" group-title="US News & Weather",NBC Boston News
-https://jmp2.uk/stvp-USBC10000037I
-#EXTINF:-1 tvg-id="USBC1500002OJ" tvg-name="NBC Chicago News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500002OJ_20261125T214233.png" group-title="US News & Weather",NBC Chicago News
-https://jmp2.uk/stvp-USBC1500002OJ
-#EXTINF:-1 tvg-id="USBC15000058Z" tvg-name="NBC Dallas Fort Worth News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC15000058Z_20261125T213846.png" group-title="US News & Weather",NBC Dallas Fort Worth News
-https://jmp2.uk/stvp-USBC15000058Z
-#EXTINF:-1 tvg-id="65790cda6e4f6a0008768764" tvg-name="NBC Los Angeles News" tvg-logo="https://images.pluto.tv/channels/65790cda6e4f6a0008768764/colorLogoPNG.png" group-title="US News & Weather",NBC Los Angeles News
-https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8
 #EXTINF:-1 tvg-id="USBC1300014R0" tvg-name="NBC New York News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1300014R0_20260421T143921.png" group-title="US News & Weather",NBC New York News
 https://jmp2.uk/stvp-USBC1300014R0
 #EXTINF:-1 tvg-id="USBC1500003VX" tvg-name="NBC Philadelphia News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500003VX_20261125T213833.png" group-title="US News & Weather",NBC Philadelphia News
 https://jmp2.uk/stvp-USBC1500003VX
 #EXTINF:-1 tvg-id="USBC3200006YA" tvg-name="NBC San Diego News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200006YA_20261125T213826.png" group-title="US News & Weather",NBC San Diego News
 https://jmp2.uk/stvp-USBC3200006YA
-#EXTINF:-1 tvg-id="USBC1500007HN" tvg-name="NBC South Florida News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500007HN_20260421T143650.png" group-title="US News & Weather",NBC South Florida News
-https://jmp2.uk/stvp-USBC1500007HN
 #EXTINF:-1 tvg-id="USBC1500004LO" tvg-name="NBC Washington DC News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500004LO_20261125T214049.png" group-title="US News & Weather",NBC Washington DC News
 https://jmp2.uk/stvp-USBC1500004LO
-#EXTINF:-1 tvg-id="US3800004JC" tvg-name="News 3 WTKR Norfolk" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3800004JC_20260421T143533.png" group-title="US News & Weather",News 3 WTKR Norfolk
-https://jmp2.uk/stvp-US3800004JC
-#EXTINF:-1 tvg-id="28844a800a4e54909eec9695aa3762b2" tvg-name="Newsmax 2" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/28844a800a4e54909eec9695aa3762b2/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1705586944532_N2_HUD_logo.png" group-title="US News & Weather",Newsmax 2
-https://jmp2.uk/rok-28844a800a4e54909eec9695aa3762b2.m3u8
+#EXTINF:-1 tvg-id="USBC360002051" tvg-name="News 5 Cleveland" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC360002051_20260421T143823.png" group-title="US News & Weather",News 5 Cleveland
+https://jmp2.uk/stvp-USBC360002051
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5fb81660b7ad2d002dcb7335" tvg-name="Newsmax2" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png" group-title="US News & Weather",Newsmax2
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fb81660b7ad2d002dcb7335/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="Newsy.us@SD" tvg-name="Newsy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Newsy_2021.svg/960px-Newsy_2021.svg.png" group-title="US News & Weather",Newsy
 https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
+#EXTINF:-1 tvg-id="US41000125A" tvg-name="Q2 News Billings" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US41000125A_20261125T213924.png" group-title="US News & Weather",Q2 News Billings
+https://jmp2.uk/stvp-US41000125A
+#EXTINF:-1 tvg-id="66a7f0a78561260008c177f2" tvg-name="Salem News Channel" tvg-logo="https://images.pluto.tv/channels/66a7f0a78561260008c177f2/colorLogoPNG.png" group-title="US News & Weather",Salem News Channel
+https://jmp2.uk/plu-66a7f0a78561260008c177f2.m3u8
+#EXTINF:-1 tvg-id="55b285cd2665de274553d66f" tvg-name="Sky News" tvg-logo="https://images.pluto.tv/channels/55b285cd2665de274553d66f/colorLogoPNG.png" group-title="US News & Weather",Sky News
+https://jmp2.uk/plu-55b285cd2665de274553d66f.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5eea71d65252710041e0ccbc" tvg-name="The Reuters 60" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8cf9c131-2d92-4d91-86b1-22ef458d703f/reuters_reutersnow_1RDX.png" group-title="US News & Weather",The Reuters 60
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5eea71d65252710041e0ccbc/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
+#EXTINF:-1 tvg-id="USBC1500008Z8" tvg-name="WAVE News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500008Z8_20261125T213744.png" group-title="US News & Weather",WAVE News
+https://jmp2.uk/stvp-USBC1500008Z8
+#EXTINF:-1 tvg-id="USBC2100020VG" tvg-name="WBAY Action 2 News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC2100020VG_20261125T214007.png" group-title="US News & Weather",WBAY Action 2 News
+https://jmp2.uk/stvp-USBC2100020VG
+#EXTINF:-1 tvg-id="USBD4200019GF" tvg-name="WBFF News Baltimore" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200019GF_20260421T144220.png" group-title="US News & Weather",WBFF News Baltimore
+https://jmp2.uk/stvp-USBD4200019GF
+#EXTINF:-1 tvg-id="USBC500007W8" tvg-name="WBRC FOX6 News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC500007W8_20261125T214245.png" group-title="US News & Weather",WBRC FOX6 News
+https://jmp2.uk/stvp-USBC500007W8
+#EXTINF:-1 tvg-id="US700004OA" tvg-name="WBTV News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US700004OA_20260421T143852.png" group-title="US News & Weather",WBTV News
+https://jmp2.uk/stvp-US700004OA
+#EXTINF:-1 tvg-id="bf7ee95e6a905222a1d24174120cc106" tvg-name="WBTV News 3" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/bf7ee95e6a905222a1d24174120cc106/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1746558434543_WBTV_EPG_Hud_LogoWBTV_HUD_logo_260x147_Centered.png" group-title="US News & Weather",WBTV News 3
+https://jmp2.uk/rok-bf7ee95e6a905222a1d24174120cc106.m3u8
+#EXTINF:-1 tvg-id="US320000396" tvg-name="WCIV News Charleston" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US320000396_20261125T214117.png" group-title="US News & Weather",WCIV News Charleston
+https://jmp2.uk/stvp-US320000396
+#EXTINF:-1 tvg-id="a1e38b83ae2a56f09f4d2ee8ed206b35" tvg-name="Weathernation" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a1e38b83ae2a56f09f4d2ee8ed206b35/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1670264331925_WN_Roku_EPG_centered.png" group-title="US News & Weather",Weathernation
+https://jmp2.uk/rok-a1e38b83ae2a56f09f4d2ee8ed206b35.m3u8
+#EXTINF:-1 tvg-id="61e9af6bfbbcc6000700119b" tvg-name="WeatherNation Los Angeles" tvg-logo="https://images.pluto.tv/channels/61e9af6bfbbcc6000700119b/colorLogoPNG.png" group-title="US News & Weather",WeatherNation Los Angeles
+https://jmp2.uk/plu-61e9af6bfbbcc6000700119b.m3u8
+#EXTINF:-1 tvg-id="US3300001TG" tvg-name="WFMY News 2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300001TG_20260421T143927.png" group-title="US News & Weather",WFMY News 2
+https://jmp2.uk/stvp-US3300001TG
 #EXTINF:-1 tvg-id="US6000053B" tvg-name="WHP News Harrisburg" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US6000053B_20260421T143901.png" group-title="US News & Weather",WHP News Harrisburg
 https://jmp2.uk/stvp-US6000053B
 #EXTINF:-1 tvg-id="US24000022U" tvg-name="WJAC News Johnstown" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US24000022U_20261125T214219.png" group-title="US News & Weather",WJAC News Johnstown
@@ -148,7 +168,7 @@ https://jmp2.uk/stvp-USBC500010IP
 #EXTINF:-1 tvg-id="USBC600013ZE" tvg-name="WXYZ Detroit 7 News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600013ZE_20261125T214316.png" group-title="US News & Weather",WXYZ Detroit 7 News
 https://jmp2.uk/stvp-USBC600013ZE
 
-# --- Classic Cable & Sitcoms (100) ---
+# --- Classic Cable & Sitcoms (95) ---
 #EXTINF:-1 tvg-id="400000292" tvg-name="Paternity Court by MGM" tvg-logo="https://canvas-lb.tubitv.com/opts/Y4bN1fFARdGeEg==/66d0923c-164a-4279-a199-206a054e98d9/CHgQeDoFMS4xLjlAAQ==" group-title="Classic Cable & Sitcoms",Paternity Court by MGM
 https://live-manifest.production-public.tubi.io/live/83325caf-81ea-40fa-8013-8510dc9a1693/playlist.m3u8
 #EXTINF:-1 tvg-id="TNTInternational.ru@SD" tvg-name="TNT International SD" tvg-logo="https://i.imgur.com/l0RGbRI.png" group-title="Classic Cable & Sitcoms",TNT International SD
@@ -159,10 +179,14 @@ https://jmp2.uk/stvp-USBD42000073E
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65fca98c60dc164e8f272332/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="6aab1ea02cfd341eb5036c5a" tvg-name="A&E's Alaska State Troopers" tvg-logo="https://images.pluto.tv/channels/6aab1ea02cfd341eb5036c5a/colorLogoPNG_1791210755629.png" group-title="Classic Cable & Sitcoms",A&E's Alaska State Troopers
 https://jmp2.uk/plu-6aab1ea02cfd341eb5036c5a.m3u8
+#EXTINF:-1 tvg-id="US4100038R9" tvg-name="AFV with Alfonso Ribeiro" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100038R9_20261023T223546SQUARE.png" group-title="Classic Cable & Sitcoms",AFV with Alfonso Ribeiro
+https://jmp2.uk/stvp-US4100038R9
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5fc705ff2f220e002d5e6bec" tvg-name="All Reality We TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/654a8db7-8ea1-4b3f-8d0e-8cd49d80c5f1/AR_Rebrand_TT_Stacked_RDX.png" group-title="Classic Cable & Sitcoms",All Reality We TV
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705ff2f220e002d5e6bec/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-60de0520281b17002cd1d4c4" tvg-name="All Weddings We TV" tvg-logo="https://provider-static.plex.tv/b/epg/channels/logos/gracenote/b170e1d41eabd27d6372fcc257813ff7.png" group-title="Classic Cable & Sitcoms",All Weddings We TV
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-60de0520281b17002cd1d4c4/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
+#EXTINF:-1 tvg-id="USBB4400016F9" tvg-name="All-Out Reality" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400016F9_20260901T055730SQUARE.png" group-title="Classic Cable & Sitcoms",All-Out Reality
+https://jmp2.uk/stvp-USBB4400016F9
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5fc705e2a2236e002d69f36d" tvg-name="AMC Thrillers" tvg-logo="https://provider-static.plex.tv/6/epg/channels/logos/gracenote/6e7af423114c9f735d17e142783f233a.png" group-title="Classic Cable & Sitcoms",AMC Thrillers
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705e2a2236e002d69f36d/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-690549d77a3fc35d95153b9e" tvg-name="America's Funniest Home Videos: Holiday Edition" tvg-logo="https://provider-static.plex.tv/epg/cms/production/50b23a80-df7b-4181-96f0-58c3a9406fa0/PLEX__LOGO_HOLIDAYEDITION_1500X1000_-_Ariana_Levi.png" group-title="Classic Cable & Sitcoms",America's Funniest Home Videos: Holiday Edition
@@ -181,10 +205,6 @@ https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
 https://jmp2.uk/plu-6ad12962e6621e77d3b88502.m3u8
 #EXTINF:-1 tvg-id="68f690e7a25ba0aab32bed92" tvg-name="BET Holiday Movies" tvg-logo="https://images.pluto.tv/channels/68f690e7a25ba0aab32bed92/colorLogoPNG_1760989733981.png" group-title="Classic Cable & Sitcoms",BET Holiday Movies
 https://jmp2.uk/plu-68f690e7a25ba0aab32bed92.m3u8
-#EXTINF:-1 tvg-id="5ca670f6593a5d78f0e85aed" tvg-name="BET Pluto TV" tvg-logo="https://images.pluto.tv/channels/5ca670f6593a5d78f0e85aed/colorLogoPNG.png" group-title="Classic Cable & Sitcoms",BET Pluto TV
-https://jmp2.uk/plu-5ca670f6593a5d78f0e85aed.m3u8
-#EXTINF:-1 tvg-id="61326275b3c86a00078e4833" tvg-name="BET Throwbacks" tvg-logo="https://images.pluto.tv/channels/61326275b3c86a00078e4833/colorLogoPNG_1759340015358.png" group-title="Classic Cable & Sitcoms",BET Throwbacks
-https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8
 #EXTINF:-1 tvg-id="663946c1b18d700008d9c168" tvg-name="BET Visionaries" tvg-logo="https://images.pluto.tv/channels/663946c1b18d700008d9c168/colorLogoPNG_1759338795452.png" group-title="Classic Cable & Sitcoms",BET Visionaries
 https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66635c20ca7b22f4c3a2d73f" tvg-name="BET x Tyler Perry Comedy" tvg-logo="https://provider-static.plex.tv/epg/cms/production/85978f12-c83c-4ef0-983d-8d215a49c62b/BET_TP_COMEDY_LOGO_VARIATION_2_-_Gabe_Evans.png" group-title="Classic Cable & Sitcoms",BET x Tyler Perry Comedy
@@ -205,8 +225,6 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67be3cc41a98
 https://jmp2.uk/plu-6a28827ef4a627f3b07df1ea.m3u8
 #EXTINF:-1 tvg-id="CheersPlusFrasier.us@SD" tvg-name="Cheers + Frasier" tvg-logo="https://images.pluto.tv/channels/66ba495ffe11e5000881f049/colorLogoPNG.png" group-title="Classic Cable & Sitcoms",Cheers + Frasier
 https://jmp2.uk/plu-66ba495ffe11e5000881f049.m3u8
-#EXTINF:-1 tvg-id="USBD2500022U5" tvg-name="Cine Retro" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2500022U5_20260421T142139SQUARE.png" group-title="Classic Cable & Sitcoms",Cine Retro
-https://jmp2.uk/stvp-USBD2500022U5
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64b710b44612b1f48e9ad31a" tvg-name="Classic Family Feud" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4a755121-3503-4036-9727-5a301db01c17/Plex_Classic_Family_Feud_Logo_1500x1000-Full_Color_-_Patty_Gopez.png" group-title="Classic Cable & Sitcoms",Classic Family Feud
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64b710b44612b1f48e9ad31a/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="61f33318210549000806a530" tvg-name="Classic Movie Westerns" tvg-logo="https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png" group-title="Classic Cable & Sitcoms",Classic Movie Westerns
@@ -215,14 +233,10 @@ https://jmp2.uk/plu-61f33318210549000806a530.m3u8
 https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
 #EXTINF:-1 tvg-id="5f15e32b297f96000768f928" tvg-name="Classic TV Comedy" tvg-logo="https://images.pluto.tv/channels/5f15e32b297f96000768f928/colorLogoPNG.png" group-title="Classic Cable & Sitcoms",Classic TV Comedy
 https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
-#EXTINF:-1 tvg-id="5f15e3cccf49290007053c67" tvg-name="Classic TV Drama" tvg-logo="https://images.pluto.tv/channels/5f15e3cccf49290007053c67/colorLogoPNG.png" group-title="Classic Cable & Sitcoms",Classic TV Drama
-https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8
 #EXTINF:-1 tvg-id="61325d18f5166c00081b84e0" tvg-name="Classic TV: Families" tvg-logo="https://images.pluto.tv/channels/61325d18f5166c00081b84e0/colorLogoPNG.png" group-title="Classic Cable & Sitcoms",Classic TV: Families
 https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralAnimation.us@SD" tvg-name="Comedy Central Animation" tvg-logo="https://i.imgur.com/uENch0P.png" group-title="Classic Cable & Sitcoms",Comedy Central Animation
 https://jmp2.uk/plu-64f8a949f5b5e4000862467c.m3u8
-#EXTINF:-1 tvg-id="5ca671f215a62078d2ec0abf" tvg-name="Comedy Central Pluto TV" tvg-logo="https://images.pluto.tv/channels/5ca671f215a62078d2ec0abf/colorLogoPNG_1785343315719.png" group-title="Classic Cable & Sitcoms",Comedy Central Pluto TV
-https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63f688faf615dc7d3f9071f7" tvg-name="Duck Dynasty by A&E" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e37442d3-0104-4006-b6c1-674a8674edb8/Duck_Dynasty_channel_logo_4c_RDX.png" group-title="Classic Cable & Sitcoms",Duck Dynasty by A&E
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63f688faf615dc7d3f9071f7/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-645e328e3ea1d2d705ef8ab2" tvg-name="E! Keeping Up" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4d7860467260498b2b98fb2f2b554793.png" group-title="Classic Cable & Sitcoms",E! Keeping Up
@@ -259,8 +273,6 @@ https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6244cf3c742b0d58cd4f2514/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="628e685ba3811100070551a8" tvg-name="Hallmark Movies and More Holiday Favorites" tvg-logo="https://images.pluto.tv/channels/628e685ba3811100070551a8/colorLogoPNG_1793556772258.png" group-title="Classic Cable & Sitcoms",Hallmark Movies and More Holiday Favorites
 https://jmp2.uk/plu-628e685ba3811100070551a8.m3u8
-#EXTINF:-1 tvg-id="HallmarkMystery.us@East" tvg-name="Hallmark Mystery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Hallmark_Mystery_2024.svg" group-title="Classic Cable & Sitcoms",Hallmark Mystery
-http://41.205.93.154/HALLMARK/index.m3u8
 #EXTINF:-1 tvg-id="5f7794162a4559000781fc12" tvg-name="Happy Days" tvg-logo="https://images.pluto.tv/channels/5f7794162a4559000781fc12/colorLogoPNG_1731835352299.png" group-title="Classic Cable & Sitcoms",Happy Days
 https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66b13b29a9ef8c41ec0841b0" tvg-name="Hit Sitcoms" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5bc80ea6-51bf-4e0a-9d51-c72e4ed18575/HitSitcoms_dark_1500x1000.png" group-title="Classic Cable & Sitcoms",Hit Sitcoms
@@ -333,8 +345,6 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 https://jmp2.uk/plu-65a9b20f0c7ff50008d3a3b6.m3u8
 #EXTINF:-1 tvg-id="USBB3200030CG" tvg-name="Universal Movies" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBB3200030CG_20261208T205126.png" group-title="Classic Cable & Sitcoms",Universal Movies
 https://jmp2.uk/stvp-USBB3200030CG
-#EXTINF:-1 tvg-id="8346cc0f3d415e39875fca80b67fd951" tvg-name="Universal Westerns" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8346cc0f3d415e39875fca80b67fd951/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1701820121460_Universal-Western-ROKU-HUD-LOGO-260x147.png" group-title="Classic Cable & Sitcoms",Universal Westerns
-https://jmp2.uk/rok-8346cc0f3d415e39875fca80b67fd951.m3u8
 #EXTINF:-1 tvg-id="6a8dd1d49547fd4fecc14d86" tvg-name="UPN Sitcoms Pluto TV" tvg-logo="https://images.pluto.tv/channels/6a8dd1d49547fd4fecc14d86/colorLogoPNG_1792077640221.png" group-title="Classic Cable & Sitcoms",UPN Sitcoms Pluto TV
 https://jmp2.uk/plu-6a8dd1d49547fd4fecc14d86.m3u8
 #EXTINF:-1 tvg-id="USANetwork.us@East" tvg-name="USA Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Classic Cable & Sitcoms",USA Network
@@ -345,12 +355,12 @@ https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62316e8eb9d292cb4ad7499f/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="5e8df4bc16e34700077e77d3" tvg-name="Western TV" tvg-logo="https://images.pluto.tv/channels/5e8df4bc16e34700077e77d3/colorLogoPNG.png" group-title="Classic Cable & Sitcoms",Western TV
 https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
-#EXTINF:-1 tvg-id="99992285" tvg-name="Xumo Free Westerns" tvg-logo="https://image.xumo.com/v1/assets/asset/XM014ULVB8EYCG/400x225.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992285%2F400x225.jpg%3Ftype%3DchannelTile" group-title="Classic Cable & Sitcoms",Xumo Free Westerns
+#EXTINF:-1 tvg-id="99992285" tvg-name="Xumo Free Westerns" tvg-logo="https://image.xumo.com/v1/assets/asset/XM05ZRDOVA98BU/400x225.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992285%2F400x225.jpg%3Ftype%3DchannelTile" group-title="Classic Cable & Sitcoms",Xumo Free Westerns
 https://d6b383jzkrtyn.cloudfront.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="5d14fc31252d35decbc4080b" tvg-name="Yo! MTV" tvg-logo="https://images.pluto.tv/channels/5d14fc31252d35decbc4080b/colorLogoPNG.png" group-title="Classic Cable & Sitcoms",Yo! MTV
 https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
 
-# --- Cartoons & Kids (19) ---
+# --- Cartoons & Kids (20) ---
 #EXTINF:-1 tvg-id="KetchupTV.us@SD" tvg-name="Ketchup TV" tvg-logo="https://i.imgur.com/XRGioQX.png" group-title="Cartoons & Kids",Ketchup TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-686452b8fbd6d9b449de2be3" tvg-name="Anime 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aa882b26-2283-430c-8e7f-8468227ad362/anime247_logo_dark_-_Jason_Hwang.png" group-title="Cartoons & Kids",Anime 24/7
@@ -371,15 +381,17 @@ https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c059
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67182cd9d321899c5dc8a00c/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="NCMEducationalKidsChannel.us@SD" tvg-name="NCM Educational and Kids Channel" tvg-logo="https://i.imgur.com/3YPvfPn.png" group-title="Cartoons & Kids",NCM Educational and Kids Channel
 https://reflect-npa.cablecast.tv/live-9/live/live.m3u8
-#EXTINF:-1 tvg-id="NickJr.us@East" tvg-name="Nick Jr." tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Cartoons & Kids",Nick Jr.
-http://212.5.144.156:8080/nickjr/index.m3u8
+#EXTINF:-1 tvg-id="5ca673e0d0bd6c2689c94ce3" tvg-name="Nickelodeon Pluto TV" tvg-logo="https://images.pluto.tv/channels/5ca673e0d0bd6c2689c94ce3/colorLogoPNG_1785344578988.png" group-title="Cartoons & Kids",Nickelodeon Pluto TV
+https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8
+#EXTINF:-1 tvg-id="USBC3600013PC" tvg-name="PBS Kids" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600013PC_20260421T142214SQUARE.png" group-title="Cartoons & Kids",PBS Kids
+https://jmp2.uk/stvp-USBC3600013PC
 #EXTINF:-1 tvg-id="5812b7d3249444e05d09cc49" tvg-name="Pluto TV Anime" tvg-logo="https://images.pluto.tv/channels/5812b7d3249444e05d09cc49/colorLogoPNG_1748797351518.png" group-title="Cartoons & Kids",Pluto TV Anime
 https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8
 #EXTINF:-1 tvg-id="67ed8f7e443f0671bc2b2368" tvg-name="Pluto TV Anime Movies" tvg-logo="https://images.pluto.tv/channels/67ed8f7e443f0671bc2b2368/colorLogoPNG_1747069531459.png" group-title="Cartoons & Kids",Pluto TV Anime Movies
 https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5ef4e1b40d9ad000423c442a" tvg-name="RetroCrush" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1fbecdfb-fdb9-4b5c-b490-0ce30557533c/Plex_RetroCrush_Logo_Light_X_Dark_BG_-_Souharddya_Basu__2_.png" group-title="Cartoons & Kids",RetroCrush
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5ef4e1b40d9ad000423c442a/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
-#EXTINF:-1 tvg-id="99992514" tvg-name="Strawberry Shortcake" tvg-logo="https://image.xumo.com/v1/assets/asset/XM05ZNYCXQ1VAD/400x225.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992514%2F400x225.jpg%3Ftype%3DchannelTile" group-title="Cartoons & Kids",Strawberry Shortcake
+#EXTINF:-1 tvg-id="99992514" tvg-name="Strawberry Shortcake" tvg-logo="https://image.xumo.com/v1/assets/asset/XM0AH1H5TNY7QD/400x225.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992514%2F400x225.jpg%3Ftype%3DchannelTile" group-title="Cartoons & Kids",Strawberry Shortcake
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="667f393836a2f90008fd17c0" tvg-name="Strawberry Shortcake and Friends" tvg-logo="https://images.pluto.tv/channels/667f393836a2f90008fd17c0/colorLogoPNG_1796231704898.png" group-title="Cartoons & Kids",Strawberry Shortcake and Friends
 https://jmp2.uk/plu-667f393836a2f90008fd17c0.m3u8
@@ -411,7 +423,7 @@ https://jmp2.uk/plu-5e94cd036cc69d0007e8a1ba.m3u8
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97410187b3c9f3581fdf4/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="6a2b0eab9465b98649cd0d2f" tvg-name="Diagnosis Murder" tvg-logo="https://images.pluto.tv/channels/6a2b0eab9465b98649cd0d2f/colorLogoPNG_1782946685197.png" group-title="True Crime",Diagnosis Murder
 https://jmp2.uk/plu-6a2b0eab9465b98649cd0d2f.m3u8
-#EXTINF:-1 tvg-id="99992255" tvg-name="Forensic Files" tvg-logo="https://image.xumo.com/v1/assets/asset/XM069L0VMACXFK/400x225.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F400x225.jpg%3Ftype%3DchannelTile" group-title="True Crime",Forensic Files
+#EXTINF:-1 tvg-id="99992255" tvg-name="Forensic Files" tvg-logo="https://image.xumo.com/v1/assets/asset/XM0RJR57UTQT7G/400x225.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F400x225.jpg%3Ftype%3DchannelTile" group-title="True Crime",Forensic Files
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="004bc9ca41ae0ffb848a75f33b34ad4a" tvg-name="Kelsi Davies: Paranormal Investigations" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/004bc9ca41ae0ffb848a75f33b34ad4a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787162259025_kelsi_davies_logo_hud.png" group-title="True Crime",Kelsi Davies: Paranormal Investigations
 https://jmp2.uk/rok-004bc9ca41ae0ffb848a75f33b34ad4a.m3u8
@@ -494,7 +506,7 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c1e64df0f1
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5f74cf7effbe690040689f3e" tvg-name="Xtreme Outdoor by HISTORY" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234991cc-10ed-4998-9713-fbe9faf3d09a/Xtreme_Outdoor_channel_logo_4c_2250x1500_-_Laura_ConnollyRDX.png" group-title="History & Docs",Xtreme Outdoor by HISTORY
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f74cf7effbe690040689f3e/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 
-# --- Sci-Fi & Fantasy (16) ---
+# --- Sci-Fi & Fantasy (19) ---
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-65622ac05dbccec83a87b641" tvg-name="BBC Sci-Fi" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3b627a5e-4c24-4f70-8392-f6d7c5080bee/BBC_SCI-FI_PLEX_BRAND_CHANNEL_Logo_Light_1500X1000_Caitlin_Schiffer.png" group-title="Sci-Fi & Fantasy",BBC Sci-Fi
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65622ac05dbccec83a87b641/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63068b870bbec3b06755a0ee" tvg-name="Classic Doctor Who" tvg-logo="https://provider-static.plex.tv/epg/cms/production/898a6ea0-15c2-476e-a7a9-18bbe0aa6e0e/PLEX_DOCTOR_WHO_CLASSIC_Logo_Light_1500X1000.png" group-title="Sci-Fi & Fantasy",Classic Doctor Who
@@ -523,7 +535,13 @@ https://jmp2.uk/plu-695c32671ca20bb8ca7fd8f7.m3u8
 https://jmp2.uk/plu-6675c88da1d7ad00084762cb.m3u8
 #EXTINF:-1 tvg-id="695c32e61ca20bb8ca802eb9" tvg-name="Star Trek: The Next Generation" tvg-logo="https://images.pluto.tv/channels/695c32e61ca20bb8ca802eb9/colorLogoPNG_1768440087394.png" group-title="Sci-Fi & Fantasy",Star Trek: The Next Generation
 https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8
+#EXTINF:-1 tvg-id="634dacf51d90320007fcd5fa" tvg-name="Star Trek: Voyager" tvg-logo="https://images.pluto.tv/channels/634dacf51d90320007fcd5fa/colorLogoPNG_1758310287876.png" group-title="Sci-Fi & Fantasy",Star Trek: Voyager
+https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
+#EXTINF:-1 tvg-id="620bfa7df72827000703ddb1" tvg-name="Stargate" tvg-logo="https://images.pluto.tv/channels/620bfa7df72827000703ddb1/colorLogoPNG.png" group-title="Sci-Fi & Fantasy",Stargate
+https://jmp2.uk/plu-620bfa7df72827000703ddb1.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-686ece9798f4de63d27483b9" tvg-name="Stargate by MGM" tvg-logo="https://provider-static.plex.tv/epg/cms/production/02ebeb10-ab05-461f-b571-dbb297023b64/Stargate_logo_dark_-_Carl_HoffeldeRDXr.png" group-title="Sci-Fi & Fantasy",Stargate by MGM
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-686ece9798f4de63d27483b9/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-689fb59eba3be0bafe349d35" tvg-name="The Outer Limits" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f2373afb-f4c2-4e2d-b61a-5b1abd8e8110/OuterLimits_logo_dark_-_Carl_HoffeldeWHITErRDX.png" group-title="Sci-Fi & Fantasy",The Outer Limits
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-689fb59eba3be0bafe349d35/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
+#EXTINF:-1 tvg-id="6913e381b6bf26bb6e798c13" tvg-name="The X-Files" tvg-logo="https://images.pluto.tv/channels/6913e381b6bf26bb6e798c13/colorLogoPNG_1767310653556.png" group-title="Sci-Fi & Fantasy",The X-Files
+https://jmp2.uk/plu-6913e381b6bf26bb6e798c13.m3u8
