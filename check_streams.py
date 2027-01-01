@@ -92,7 +92,7 @@ def parse_m3u(text):
                 "logo": m.group(1) if m else "",
                 "group": g.group(1) if g else "Uncategorized",
                 "tvg_id": i.group(1) if i else "",
-                "url": ln,
+                "url": strip_sensitive_params(ln),
             })
             extinf = None
     return entries
@@ -109,7 +109,7 @@ def serialize(entries, header="#EXTM3U x-tvg-url=\"https://i.mjh.nz/all/epg.xml.
             out.append(f'#EXTINF:-1 tvg-id="{e.get("tvg_id", "")}" tvg-name="{e["name"]}" '
                        f'tvg-logo="{e["logo"]}" '
                        f'group-title="{e["group"]}",{e["name"]}')
-            out.append(e["url"])
+            out.append(strip_sensitive_params(e["url"]))
     return "\n".join(out) + "\n"
 
 # ---------------------------------------------------------------- probing
@@ -158,6 +158,27 @@ def fetch_full(url, timeout, cap=64 * 1024 * 1024):
         return r.status, r.headers.get("Content-Type", ""), b"".join(chunks), r.geturl()
 
 SENSITIVE_PARAM = re.compile(r"token|api[-_]?key|auth|passw|secret|session", re.I)
+
+def strip_sensitive_params(url):
+    """Remove credential query parameters from a stream URL entirely.
+
+    Some upstream source playlists embed a shared credential parameter in
+    every stream URL. Playlists this pipeline writes are committed to a
+    public repo, so credentials must never pass through: URLs are stripped
+    at parse time (nothing downstream ever sees them) and again at
+    serialize time. A URL that only works with its credential simply
+    probes dead and stays out of the playlist.
+    """
+    try:
+        parts = urllib.parse.urlsplit(url)
+        if not parts.query:
+            return url
+        q = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
+             if not SENSITIVE_PARAM.search(k)]
+        return urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(q)))
+    except Exception:
+        return re.sub(r"([?&])[^=&#\s]*?(?:token|api[-_]?key|auth|passw|secret|session)[^=&#\s]*=[^&#\s]*&?",
+                      r"\1", url, flags=re.I).rstrip("?&")
 
 def redact_url(url):
     """Mask credential parameter values before a URL lands in a report file
@@ -438,6 +459,13 @@ def self_test():
     url, r = find_replacement("Cartoon Network East", fake, 0.85)
     assert url == "http://c/w" and r >= 0.85
     assert find_replacement("Totally Unrelated Show", fake, 0.85)[0] is None
+    # credential stripping: playlist output must never carry credential params
+    assert strip_sensitive_params("https://h/x.m3u8?X-Plex-Token=SECRET&foo=bar") == "https://h/x.m3u8?foo=bar"
+    assert strip_sensitive_params("https://h/x.m3u8?X-Plex-Token=SECRET") == "https://h/x.m3u8"
+    assert strip_sensitive_params("https://h/x.m3u8") == "https://h/x.m3u8"
+    _es = parse_m3u('#EXTM3U\n#EXTINF:-1 tvg-name="A" group-title="G",A\nhttps://h/a.m3u8?X-Plex-Token=SECRET\n')
+    assert _es[0]["url"] == "https://h/a.m3u8"
+    assert "SECRET" not in serialize(_es) and "X-Plex-Token" not in serialize(_es)
     # credential redaction for report output
     assert "SECRET" not in redact_url("https://h/x.m3u8?X-Plex-Token=SECRET&foo=bar")
     assert "foo=bar" in redact_url("https://h/x.m3u8?X-Plex-Token=SECRET&foo=bar")
