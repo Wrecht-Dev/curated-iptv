@@ -7,6 +7,15 @@ stream daily, replaces dead URLs by re-pulling the sources and
 name-matching, quarantines channels it cannot fix, and publishes the
 result to GitHub Pages.
 
+## Used by Starhold
+
+This playlist is the Live TV lineup source for the
+[Starhold](https://github.com/Wrecht-Dev/starhold) media server: its genre
+groups — including US News & Weather, home of ABC 7 New York (WABC) — show
+up as channel groups in Starhold's guide. The daily self-healing matters
+there: a channel that dies is repaired or quarantined before it reaches
+the guide.
+
 ## Use in your player
 
 | Setting | Value |
