@@ -127,6 +127,8 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951299/hls/playlist.m3u8?includeAss
 https://live-content.xumo.com/2487/content/XM01H4JBUKMMRA/26725815/master.m3u8
 
 # --- US News & Weather (80) ---
+#EXTINF:-1 tvg-id="USBD300017KE" tvg-name="ABC (WABC New York)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD300017KE_20260421T144117.png" group-title="US News & Weather",ABC (WABC New York)
+https://jmp2.uk/stvp-USBD300017KE
 #EXTINF:-1 tvg-id="US4000033L" tvg-name="BBC News" tvg-logo="http://img.platform.wurl.dev/channel/1655/lg/9ba693/LG-960x540_v1.png" group-title="US News & Weather",BBC News
 https://wurlrainbowmedia.global.transmit.live/hls/68c49fa109574e8405506cb6/v1/amcnetworks_bbcnews_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="USAJ30000041W" tvg-name="Bloomberg Originals" tvg-logo="https://provider-static.plex.tv/epg/cms/production/917a3927-bed5-4e71-867d-64a5bd7b2c64/BBOriginals_2023_Plex_Stacked_WHTrdx.png" group-title="US News & Weather",Bloomberg Originals
