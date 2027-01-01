@@ -134,7 +134,7 @@ def main():
                 continue
             for extinf, url in parse(path):
                 raw_name = get_name(extinf)
-                n = RENAMES.get(clean(raw_name), clean(raw_name))
+                n = clean(raw_name)
                 key = n.lower()
                 if not n or EXCLUDE.search(n):
                     continue
@@ -147,6 +147,7 @@ def main():
     # regroup + sort
     buckets = {g: [] for g, _ in GROUPS}
     for key, (n, extinf, url, gname) in seen.items():
+        n = RENAMES.get(n, n)
         logo = get_logo(extinf)
         # carry the source's canonical tvg-id through when it provides one
         # (iptv-org entries do) instead of discarding it; epg_match.py still
